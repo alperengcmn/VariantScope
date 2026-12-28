@@ -1,0 +1,7 @@
+*.gz binary
+*.png binary
+*.vcf text eol=lf
+*.tsv text eol=lf
+*.yaml text eol=lf
+*.fasta text eol=lf
+*.gff3 text eol=lf

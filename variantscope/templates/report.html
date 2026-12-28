@@ -1,0 +1,155 @@
+{% macro table(t, note="") %}
+{% if t.rows %}
+<div class="scroll"><table>
+<thead><tr>{% for c in t.columns %}<th scope="col">{{ c.replace("_", " ") }}</th>{% endfor %}</tr></thead>
+<tbody>{% for r in t.rows %}<tr>{% for v in r %}<td{% if v | length > 40 %} class="long"{% endif %}>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table></div>
+{% if t.shown < t.total %}<p class="note">Showing {{ t.shown }} of {{ t.total }} rows; the TSV file has all of them.</p>{% endif %}
+{% else %}<p class="note">{{ note or "Nothing to report." }}</p>{% endif %}
+{% endmacro %}
+{% macro figure(prefix) %}
+{% for f in figures if f.id.startswith(prefix) %}
+{% if f.data %}<figure><img src="data:image/png;base64,{{ f.data }}" alt="{{ f.title }}. {{ f.caption }}"><figcaption><strong>{{ f.title }}.</strong> {{ f.caption }}</figcaption></figure>
+{% else %}<p class="note">Figure not drawn ({{ f.title }}): {{ f.reason }}.</p>{% endif %}
+{% endfor %}
+{% endmacro %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} - VariantScope report</title>
+<style>
+:root { --ink:#191919; --muted:#5c5c5c; --line:#dedede; --soft:#f6f7f9; --accent:#1b64be; }
+* { box-sizing:border-box; }
+html { scroll-padding-top:1rem; }
+body { margin:0; color:var(--ink); background:#fff; font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+.layout { display:grid; grid-template-columns:210px minmax(0,1fr); max-width:1240px; margin:0 auto; }
+nav { position:sticky; top:0; align-self:start; max-height:100vh; overflow:auto; padding:2rem 1rem; font-size:13px; }
+nav a { display:block; padding:.25rem 0; color:var(--muted); text-decoration:none; }
+nav a:hover, nav a:focus { color:var(--accent); text-decoration:underline; }
+main { padding:2rem 1.5rem 4rem; min-width:0; }
+h1 { margin:0; font-size:1.8rem; line-height:1.2; }
+h2 { margin:2.6rem 0 .8rem; padding-top:.9rem; border-top:1px solid var(--line); font-size:1.25rem; }
+h3 { margin:1.5rem 0 .5rem; font-size:1rem; }
+.sub, .note, figcaption { color:var(--muted); }
+.note, figcaption { font-size:13px; }
+.warning { margin:1.2rem 0; padding:.8rem 1rem; background:var(--soft); border:1px solid var(--line); border-radius:6px; }
+dl.key { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; margin:1.4rem 0; background:var(--line); border:1px solid var(--line); }
+dl.key div { padding:.7rem .8rem; background:#fff; }
+dl.key dt { color:var(--muted); font-size:12px; }
+dl.key dd { margin:0; font-size:1.35rem; font-weight:600; }
+.scroll { overflow-x:auto; margin:.6rem 0; }
+table { border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
+th, td { padding:.35rem .7rem; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+th { font-weight:600; white-space:nowrap; background:var(--soft); }
+td { white-space:nowrap; }
+td.long { min-width:24rem; white-space:normal; overflow-wrap:anywhere; }
+figure { margin:1.2rem 0; }
+figure img { display:block; max-width:100%; max-height:760px; height:auto; }
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:0 2rem; }
+pre { overflow:auto; padding:1rem; background:var(--soft); font-size:12px; }
+li { margin:.35rem 0; }
+@media (max-width:800px) { .layout { display:block; } nav { position:static; padding:1rem 1.5rem 0; columns:2; } dl.key { grid-template-columns:repeat(2,1fr); } main { padding:1rem 1.5rem 3rem; } }
+@media print { nav { display:none; } .layout { display:block; } figure, tr { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="layout">
+<nav aria-label="Report sections">
+{% for id, name in [("input","Input and samples"),("validation","Validation"),("filtering","Quality filtering"),("classification","Classification"),("frequency","Allele frequency"),("genotypes","Genotypes"),("samples","Samples"),("annotation","Functional annotation"),("genes","Genes"),("population","Populations"),("interpretation","Interpretation"),("methods","Methods"),("limitations","Limitations"),("reproducibility","Reproducibility"),("references","References")] %}
+<a href="#{{ id }}">{{ name }}</a>
+{% endfor %}
+</nav>
+<main>
+<h1>{{ title }}</h1>
+<p class="sub">VariantScope {{ s.analysis.version }} &middot; {{ s.analysis.timestamp_utc }} &middot; {{ s.dataset.input_file }}</p>
+<p class="warning">{{ disclaimer }}</p>
+<dl class="key">{% for k, v in key_figures %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+{% for n in s.notes %}<p class="note">{{ n }}</p>{% endfor %}
+
+<h2 id="input">Input and samples</h2>
+<p>{{ s.dataset.fileformat or "Unknown version" }}, {{ s.validation.container }}, {{ s.dataset.n_samples }} sample(s), contigs with variants: {{ s.dataset.contigs_with_variants | join(", ") }}.</p>
+<ul>
+<li>Reference named in the VCF header: {{ s.dataset.reference_declared_in_header or "none" }}</li>
+<li>Assembly named on contig lines: {{ s.dataset.assemblies_declared_on_contigs | join(", ") or "none" }}</li>
+<li>Reference FASTA supplied: {{ s.dataset.reference_fasta or "none; REF alleles were not verified" }}</li>
+<li>Samples: {{ s.dataset.samples | join(", ") or "none (sites-only file)" }}</li>
+</ul>
+
+<h2 id="validation">Validation</h2>
+<p>{{ s.validation.n_records | num }} record(s) interpreted, {{ s.validation.n_malformed | num }} excluded as malformed. {{ s.validation.n_errors | num }} error(s), {{ s.validation.n_warnings | num }} warning(s).</p>
+{{ table(tables.validation_counts, "No findings.") }}
+{% if tables.validation_issues.rows %}<h3>Errors and warnings</h3>{{ table(tables.validation_issues) }}{% endif %}
+
+<h2 id="filtering">Quality filtering</h2>
+<p>{{ s.filtering.n_passed | num }} of {{ s.filtering.n_input | num }} sites passed the hard filters; {{ s.filtering.masked_genotypes.total | num }} genotype(s) were set to missing. Samples removed: {{ s.filtering.dropped_samples | join(", ") or "none" }}.</p>
+<div class="pair"><div><h3>Active parameters</h3>{{ table(tables.filter_parameters) }}</div>
+<div><h3>Rejections per filter</h3>{{ table(tables.filters, "No site was rejected.") }}<p class="note">A site can fail several filters.</p></div></div>
+{% if tables.masked.rows %}<h3>Masked genotypes</h3>{{ table(tables.masked) }}{% endif %}
+<h3>Descriptive quality of passing sites</h3>
+{{ table(tables.quality) }}
+{{ figure("06") }}
+
+<h2 id="classification">Variant classification</h2>
+<div class="pair"><div>{{ table(tables.site_types) }}</div><div>{{ table(tables.allele_types) }}</div></div>
+<p>Transitions: {{ s.classification.transitions | num }}. Transversions: {{ s.classification.transversions | num }}. Ts/Tv: {{ s.classification.ts_tv_ratio | num(2) }}. Multiallelic sites: {{ s.classification.n_multiallelic_sites | num }}.</p>
+{{ figure("01") }}{{ figure("02") }}{{ figure("10") }}
+
+<h2 id="frequency">Allele frequency</h2>
+<p>Denominator: AN, the number of called alleles at the site. {{ (s.allele_frequency.n_singleton_alleles or 0) | num if s.allele_frequency.n_alleles_with_af else 0 }} ALT allele(s) are singletons.</p>
+{{ table(tables.frequency, "No allele frequency could be computed.") }}
+{{ figure("03") }}
+
+<h2 id="genotypes">Genotypes</h2>
+{% if s.genotypes.n_genotypes %}
+{{ table(tables.genotypes) }}
+<p>Heterozygosity: {{ s.genotypes.heterozygosity | num }} of fully called genotypes with ploidy two or higher. Phased genotypes: {{ s.genotypes.n_phased | num }}. Hardy-Weinberg: {{ s.hardy_weinberg.n_tested | num }} loci tested, {{ s.hardy_weinberg["n_q_below_0.05"] | num }} with q &lt; 0.05.</p>
+{% else %}<p class="note">The file has no genotypes.</p>{% endif %}
+{{ figure("04") }}{{ figure("07") }}
+
+<h2 id="samples">Sample-level summary</h2>
+{{ table(tables.samples, "The file has no samples.") }}
+{{ figure("05") }}
+
+<h2 id="annotation">Functional annotation</h2>
+{% if s.annotation.available %}
+<p>Source: {{ s.annotation.source }}. Evidence: {{ s.annotation.evidence }}.</p>
+{{ table(tables.consequences) }}
+{% for n in s.annotation.notes %}<p class="note">{{ n }}</p>{% endfor %}
+{% else %}<p class="note">No annotation source was available. All other analyses are unaffected.</p>{% endif %}
+{% if s.annotation.clinvar is defined %}<p>ClinVar file {{ s.annotation.clinvar.file }}: {{ s.annotation.clinvar.n_matched_alleles }} matching allele(s). {{ s.annotation.clinvar.note }}</p>{% endif %}
+{{ figure("09") }}
+
+<h2 id="genes">Gene-level summary</h2>
+{% if s.genes.available %}<p>{{ s.genes.n_sites_in_genes | num }} site(s) lie in {{ s.genes.n_genes_with_variants | num }} gene(s); {{ s.genes.n_sites_in_multiple_genes | num }} of them overlap more than one gene and are counted in each.</p>{% endif %}
+{{ table(tables.genes, "No gene-level annotation.") }}
+{{ figure("08") }}
+
+<h2 id="population">Population comparison</h2>
+{{ table(tables.populations, "No populations were compared.") }}
+{% if tables.fst.rows %}<h3>Pairwise differentiation</h3>{{ table(tables.fst) }}{% endif %}
+{% for n in s.population.notes %}<p class="note">{{ n }}</p>{% endfor %}
+{{ figure("11") }}
+
+<h2 id="interpretation">Interpretation</h2>
+<ul>{% for i in interpretation %}<li>{{ i }}</li>{% endfor %}</ul>
+
+<h2 id="methods">Methods</h2>
+{% for name, text in methods %}<p><strong>{{ name }}.</strong> {{ text }}</p>{% endfor %}
+
+<h2 id="limitations">Limitations</h2>
+<ul>{% for i in limitations %}<li>{{ i }}</li>{% endfor %}</ul>
+
+<h2 id="reproducibility">Reproducibility</h2>
+<p>Python {{ s.analysis.python }} on {{ s.analysis.platform }}.</p>
+{{ table(tables.files) }}
+<div class="pair"><div>{{ table(tables.packages) }}</div><div>{{ table(tables.tools) }}</div></div>
+<details><summary>Complete configuration</summary><pre>{{ configuration }}</pre></details>
+
+<h2 id="references">References</h2>
+<ol>{% for r in references %}<li>{{ r }}</li>{% endfor %}</ol>
+</main>
+</div>
+</body>
+</html>

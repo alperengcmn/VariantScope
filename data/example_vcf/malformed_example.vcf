@@ -1,0 +1,28 @@
+##fileformat=VCFv4.2
+##source=VariantScope_synthetic_example_data (simulated; not real individuals)
+##reference=synthetic_reference.fasta
+##contig=<ID=synth1,length=60000,assembly=VariantScope-synthetic-1>
+##contig=<ID=synth2,length=40000,assembly=VariantScope-synthetic-1>
+##contig=<ID=synthX,length=20000,assembly=VariantScope-synthetic-1>
+##contig=<ID=synthMT,length=5000,assembly=VariantScope-synthetic-1>
+##FILTER=<ID=PASS,Description="All filters passed">
+##FILTER=<ID=LowQual,Description="Simulated low-quality site">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="ALT allele count">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Called allele number">
+##INFO=<ID=AF,Number=A,Type=Float,Description="ALT allele frequency">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total depth">
+##INFO=<ID=SVTYPE,Number=1,Type=String,Description="Type of structural variant">
+##INFO=<ID=SVLEN,Number=A,Type=Integer,Description="Length difference between REF and ALT">
+##INFO=<ID=END,Number=1,Type=Integer,Description="End position">
+##ALT=<ID=DEL,Description="Deletion">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Genotype quality">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SYN_A01	SYN_A02
+synth1	632	.	G	A	13.7	LowQual	AC=12;AN=40;AF=0.3000;DP=213	GT:AD:DP:GQ	0/0:7,0:7:44	0/0:7,0:7:24
+synth1	12x	.	A	AAG	431.8	PASS	AC=22;AN=48;AF=0.4583;DP=740	GT:AD:DP:GQ	0/1:14,21:35:78	0/0:35,0:35:66
+synth1	1241	.	A	Q	431.8	PASS	AC=22;AN=48;AF=0.4583;DP=740	GT:AD:DP:GQ	0/1:14,21:35:78	0/0:35,0:35:66
+synth1	1241	.	A	AAG	431.8	PASS
+synth1	1241	.	A	AAG	431.8	PASS	AC=22;AN=48;AF=0.4583;DP=740	GT:AD:DP:GQ	0/7:1,1:2:30	0/0:35,0:35:66
+synth1	1295	.	T	C	395.3	PASS	AC=14;AN=46;AF=0.3043;DP=724	GT:AD:DP:GQ	0/1:20,9:29:79	0/1:16,15:31:70

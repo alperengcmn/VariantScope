@@ -1,0 +1,17 @@
+# Configuration used for the bundled synthetic example (see scripts/run_example.sh).
+classification: {}
+filtering:
+  min_qual: 30
+  min_depth: 8
+  max_missing: 0.25
+  exclude_filters: [LowQual]
+  max_sample_missing: 0.5
+normalization:
+  assembly: VariantScope-synthetic-1
+annotation:
+  upstream_window: 1000        # genes in the synthetic genome are only a few kb apart
+  downstream_window: 1000
+population:
+  non_autosomal_contigs: [synthX, synthMT]
+report:
+  title: Synthetic cohort example

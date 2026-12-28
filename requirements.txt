@@ -1,0 +1,12 @@
+# Runtime dependencies, identical to [project.dependencies] in pyproject.toml.
+biopython>=1.83
+cyvcf2>=0.31; sys_platform != "win32"
+jinja2>=3.1
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.2
+pysam>=0.23.3; sys_platform != "win32"
+pyyaml>=6.0
+scipy>=1.12
+seaborn>=0.13
+typer>=0.19.0

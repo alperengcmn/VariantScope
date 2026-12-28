@@ -1,0 +1,25 @@
+{
+  "backend": "python",
+  "reference_file": "synthetic_reference.fasta",
+  "assembly": "VariantScope-synthetic-1",
+  "n_input_records": 624,
+  "n_output_records": 669,
+  "n_ref_mismatch": 0,
+  "actions": {
+    "decomposed": 90,
+    "left_aligned": 20,
+    "not_applicable": 4,
+    "trimmed": 32,
+    "unchanged": 546
+  },
+  "n_duplicate_records_after": 0,
+  "n_malformed_excluded": 0,
+  "parameters": {
+    "backend": "python",
+    "left_align": true,
+    "decompose": true,
+    "other_allele": "0",
+    "on_ref_mismatch": "abort",
+    "assembly": "VariantScope-synthetic-1"
+  }
+}

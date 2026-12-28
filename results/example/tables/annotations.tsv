@@ -1,0 +1,345 @@
+chrom	pos	ref	alt	record_index	allele_index	terms	impact	impact_source	gene_id	gene_name	transcript_id	biotype	hgvs_c	hgvs_p	source	category
+synth1	1241	A	AAG	0	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	1295	T	C	1	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	1345	G	A	2	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	1345G>A	9V>9M	bcftools csq (local, not haplotype-aware)	Missense
+synth1	1499	T	TGAGTAC	3	1	inframe_insertion	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	1499T>TGAGTAC	60F>60LST	bcftools csq (local, not haplotype-aware)	In-frame insertion
+synth1	1737	G	A	4	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	1737G>A	139R	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	1912	G	T	5	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2157	C	T	6	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2269	G	C	7	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2313	T	C	8	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2396	A	T	9	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2487	T	G	10	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	2487T>G	187I>187M	bcftools csq (local, not haplotype-aware)	Missense
+synth1	2530	C	T,A	11	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	2530C>T	202H>202Y	bcftools csq (local, not haplotype-aware)	Missense
+synth1	2530	C	T,A	11	2	missense_variant	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	2530C>A	202H>202N	bcftools csq (local, not haplotype-aware)	Missense
+synth1	2624	A	G	12	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	2624A>G	233Q>233R	bcftools csq (local, not haplotype-aware)	Missense
+synth1	2740	A	G,C	13	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2740	A	G,C	13	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2943	TA	CA,T	14	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	2943	TA	CA,T	14	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	3105	G	A	15	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	3251	A	AAAG	16	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	3424	G	A	17	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	3477	T	C	18	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00001	SYN1	SYNT00001.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	7902	A	G	37	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	7958	A	G,C	38	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	7958	A	G,C	38	2	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	8062	G	A	39	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8062G>A	387C	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	8118	T	A	40	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8118T>A	369R>369W	bcftools csq (local, not haplotype-aware)	Missense
+synth1	8309	C	T	41	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	8536	T	C	42	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8536T>C	286Y>286C	bcftools csq (local, not haplotype-aware)	Missense
+synth1	8735	A	G	43	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8735A>G	220W>220R	bcftools csq (local, not haplotype-aware)	Missense
+synth1	8819	CGG	C	44	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8819CGG>C	191AAHNHCVVVSNSYDKNVAGRKSRTLWVLTWRNELKHQRGVYGYLWQENLMQSRSPPFDYMAALAALYIIFFHSMLSSPRSDIHVVTSVISCCLKRYKTVTLLFKNNVCPAIYYRCVYISVHLIGRMEQHRIKKDTLTVKPFLLWRKITIGSTHDPCRIYVYMGKNLPLNSRALAKHFTRIVFANPCDRRAYESIFVCVVAP*>191GP*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	8912	G	A	45	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8912G>A	161L	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	8949	G	A	46	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synth1	8949	G	A	46	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	8949G>A	148I	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	9182	G	A	47	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	9182	G	A	47	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	9267	G	C	48	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	9267	G	C	48	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	9328	C	T	49	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	9328C>T	134K	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	9383	G	A	50	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	9383G>A	116T>116M	bcftools csq (local, not haplotype-aware)	Missense
+synth1	9714	ATA	GTA	51	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	9714ATA>GTA	6C>6R	bcftools csq (local, not haplotype-aware)	Missense
+synth1	9793	TG	CA	52	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00002	SYN2	SYNT00002.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	9854	AAA	GAA	53	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	9961	A	G	54	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	10276	AAC	GGATA	55	1	feature_elongation	HIGH	Ensembl term ranking	SYNG00003	SYN3-AS	SYNT00003.1	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Other
+synth1	10276	AAC	GGATA	55	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	10627	T	TAGAA	56	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00003	SYN3-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth1	14554	G	A	68	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	14597	T	G	69	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	15012	A	G	70	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	15077	ATA	GTA	71	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	15221	AA	A	72	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	15287	TG	T	73	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	15578	AAG	A	74	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	15716	T	C	75	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	15716T>C	85L	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	15850	T	C	76	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	15850T>C	130I>130T	bcftools csq (local, not haplotype-aware)	Missense
+synth1	15988	A	G	77	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	15988A>G	176E>176G	bcftools csq (local, not haplotype-aware)	Missense
+synth1	16685	G	A	78	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	16685G>A	274M>274I	bcftools csq (local, not haplotype-aware)	Missense
+synth1	16724	T	C	79	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	16724T>C	287A	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	16797	A	C	80	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	16797A>C	312T>312P	bcftools csq (local, not haplotype-aware)	Missense
+synth1	16852	TTG	CTG	81	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	16852TTG>CTG	330V>330A	bcftools csq (local, not haplotype-aware)	Missense
+synth1	16890	G	T	82	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	16890G>T	343G>343C	bcftools csq (local, not haplotype-aware)	Missense
+synth1	17084	ACT	A	83	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	17084ACT>A	407KLVCSPSDITIL*>407KSLQSE*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	17232	C	A	84	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00004	SYN4	SYNT00004.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	21263	T	C,A	101	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	21263	T	C,A	101	2	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	21348	G	A	102	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	21445	C	T	103	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	21445C>T	367R	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	21586	A	C	104	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	21619	G	T	105	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	21668	G	A	106	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	21910	T	TCTATAT	107	1	inframe_insertion	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	21910T>TCTATAT	307Q>307HIE	bcftools csq (local, not haplotype-aware)	In-frame insertion
+synth1	22025	T	C	108	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	22025T>C	269R>269G	bcftools csq (local, not haplotype-aware)	Missense
+synth1	22082	G	GG	109	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	22082G>GG	249FRLVMRSIQLMPMQVQANGMRPCVTLRLTDKSFNAIHVLKSKHGMIRLARSTGRNLNFQDSPAPIFLRAIPSRSRDQLEVQLLSRYLSDIFSNSYCDAGNVRTYTTLRSGMLILILLIRYLIPHRRKSRSSPLMFKVTQV*>249FPLSNEIYSAYANAGTS*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	22169	G	GGAGTC	110	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	22169G>GGAGTC	221LLLGLSERSRAIRRWSGVTAVTQVVTGPFRLVMRSIQLMPMQVQANGMRPCVTLRLTDKSFNAIHVLKSKHGMIRLARSTGRNLNFQDSPAPIFLRAIPSRSRDQLEVQLLSRYLSDIFSNSYCDAGNVRTYTTLRSGMLILILLIRYLIPHRRKSRSSPLMFKVTQV*>221DSSCWVSVNGLERFDVGVE*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	22209	GGT	G	111	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	22250	G	GGG	112	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	22594	T	C	113	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	22921	G	A	114	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	22921G>A	172D	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	22953	A	AC	115	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	22953A>AC	162WASFQYSVSSDKLTLASYKETFISVLAGQQNTHAPHISIEWPKVHTNRYHGKIDQVLVVLLLGLSERSRAIRRWSGVTAVTQVVTGPFRLVMRSIQLMPMQVQANGMRPCVTLRLTDKSFNAIHVLKSKHGMIRLARSTGRNLNFQDSPAPIFLRAIPSRSRDQLEVQLLSRYLSDIFSNSYCDAGNVRTYTTLRSGMLILILLIRYLIPHRRKSRSSPLMFKVTQV*>162VG*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	23162	G	T	116	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	23437	A	G	117	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	23619	T	A	118	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	23619T>A	92K>92I	bcftools csq (local, not haplotype-aware)	Missense
+synth1	23684	G	C	119	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	23684G>C	70F>70L	bcftools csq (local, not haplotype-aware)	Missense
+synth1	23748	CGGGAGGTAG	C	120	1	inframe_deletion	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	23748CGGGAGGTAG>C	46ATSR>46G	bcftools csq (local, not haplotype-aware)	In-frame deletion
+synth1	23780	G	C	121	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	23780G>C	38S>38R	bcftools csq (local, not haplotype-aware)	Missense
+synth1	24006	C	G	122	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	24052	C	T	123	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	24225	G	C	124	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	24282	A	G	125	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00005	SYN5	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	24327	G	A	126	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synth1	24362	G	GTA	127	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	24362G>GTA	18HHCLNLITNQGIQNQYGGVSSLKIEDQHATSRRENHWHYHAVELVDEQSARWFSSVNDILKMFILNYYNSSLSYKGSGGIKRLKDQDVNNLVKAVDDYLYRNSVDVRSCNGRIFTSVVFANYFNSDPKNDFKNSWLSSATTSLHWASFQYSVSSDKLTLASYKETFISVLAGQQNTHAPHISIEWPKVHTNRYHGKIDQVLVVLLLGLSERSRAIRRWSGVTAVTQVVTGPFRLVMRSIQLMPMQVQANGMRPCVTLRLTDKSFNAIHVLKSKHGMIRLARSTGRNLNFQDSPAPIFLRAIPSRSRDQLEVQLLSRYLSDIFSNSYCDAGNVRTYTTLRSGMLILILLIRYLIPHRRKSRSSPLMFKVTQV*>18YTTA*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	24412	A	T	128	1	start_lost	HIGH	Ensembl term ranking	SYNG00005	SYN5	SYNT00005.1	protein_coding	24412A>T	1M>1K	bcftools csq (local, not haplotype-aware)	Start lost
+synth1	27881	G	C	147	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	28035	A	C	148	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28035A>C	17L>17F	bcftools csq (local, not haplotype-aware)	Missense
+synth1	28151	C	T	149	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28151C>T	56P>56L	bcftools csq (local, not haplotype-aware)	Missense
+synth1	28269	A	G	150	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28269A>G	95V	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	28316	C	CTG	151	1	splice_donor_variant	HIGH	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice donor
+synth1	28534	C	A	152	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	28657	TG	CG,T	153	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28657TG>CG	117L>117P	bcftools csq (local, not haplotype-aware)	Missense
+synth1	28657	TG	CG,T	153	2	frameshift_variant	HIGH	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28657TG>T	117LITGGSMLRMFSIRKSSETLHSRILNHPSTPVQYRRCFGNMSLFQYMRCFLEPPDDDRNSFSKWDLFYRITLLPRKRNTAEVSLPSLERSQSFQPLFIVSPLDADNTAIGSTRHAEANLPNDEGDDHQAYMTIVWNYPPLLLSCPSLSTLLRTSVSTPTNGVKPAPNMMRTIMWTGCN*>117LLLGAVC*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	28731	A	T	154	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28731A>T	142N>142Y	bcftools csq (local, not haplotype-aware)	Missense
+synth1	28824	G	A	155	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	28824G>A	173D>173N	bcftools csq (local, not haplotype-aware)	Missense
+synth1	28876	T	G	156	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	29107	G	A	157	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	29107G>A	196A>196T	bcftools csq (local, not haplotype-aware)	Missense
+synth1	29265	A	C	158	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	29265A>C	248T	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	29301	T	C	159	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	29301T>C	260C	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	29397	A	T	160	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	29397A>T	292G	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	29456	C	T	161	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	29525	A	AA	162	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	29565	C	G	163	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00006	SYN6	SYNT00006.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	34543	G	A	181	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	34736	G	A,T	182	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	34736G>A	332T>332I	bcftools csq (local, not haplotype-aware)	Missense
+synth1	34736	G	A,T	182	2	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	34736G>T	332T>332N	bcftools csq (local, not haplotype-aware)	Missense
+synth1	34809	G	A,C	183	1	stop_gained	HIGH	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	34809G>A	308R>308*	bcftools csq (local, not haplotype-aware)	Stop gained
+synth1	34809	G	A,C	183	2	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	34809G>C	308R>308G	bcftools csq (local, not haplotype-aware)	Missense
+synth1	35206	C	T	184	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	35206C>T	263V>263I	bcftools csq (local, not haplotype-aware)	Missense
+synth1	35488	A	C	185	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	35617	C	T	186	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	35700	GA	G	187	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	35972	T	A	188	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	35972T>A	188A	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	36307	A	T	189	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	36450	AT	A	190	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36450AT>A	174GSMMRSIIPGGRHIAITIFWVLLTTSQLTPCFVARPATKPLHATFIISRDGIPCKSCSTKQCTVCIFIIYSHTLALRVLLLHLDSYWLIVYCSWTRGQIELRISVYAQITRGTIRFICGEALLGTLPVKCPLHSRSKVIIVYVGHVPRFHIYTITYISTLWLATNL*>174GL*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	36491	T	C	191	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36491T>C	161D>161G	bcftools csq (local, not haplotype-aware)	Missense
+synth1	36522	G	A	192	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36522G>A	151H>151Y	bcftools csq (local, not haplotype-aware)	Missense
+synth1	36557	G	A	193	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36557G>A	139T>139I	bcftools csq (local, not haplotype-aware)	Missense
+synth1	36815	T	G	194	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36815T>G	53K>53T	bcftools csq (local, not haplotype-aware)	Missense
+synth1	36849	T	G	195	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36849T>G	42K>42Q	bcftools csq (local, not haplotype-aware)	Missense
+synth1	36889	A	T	196	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36889A>T	28S	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	36972	T	G	197	1	start_lost	HIGH	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	36972T>G	1M>1L	bcftools csq (local, not haplotype-aware)	Start lost
+synth1	37031	A	G	198	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	37089	AC	GC,A	199	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	37089	AC	GC,A	199	2	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00007	SYN7	SYNT00007.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	41271	C	T	220	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	41344	T	A	221	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	41344T>A	10Y>10N	bcftools csq (local, not haplotype-aware)	Missense
+synth1	41443	A	G	222	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	41443A>G	43T>43A	bcftools csq (local, not haplotype-aware)	Missense
+synth1	41474	A	G	223	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	41474A>G	53Y>53C	bcftools csq (local, not haplotype-aware)	Missense
+synth1	41658	C	T,G	224	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	41658	C	T,G	224	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	41912	C	T	225	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	41988	C	T	226	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	41988C>T	71L	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	42547	G	A	227	1	stop_gained	HIGH	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	42547G>A	139W>139*	bcftools csq (local, not haplotype-aware)	Stop gained
+synth1	42662	A	C	228	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	42662A>C	177L>177F	bcftools csq (local, not haplotype-aware)	Missense
+synth1	42693	T	C	229	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	42693T>C	188Y>188H	bcftools csq (local, not haplotype-aware)	Missense
+synth1	43167	A	C	230	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	43167A>C	222Q>222H	bcftools csq (local, not haplotype-aware)	Missense
+synth1	43379	G	T	231	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	43419	T	C	232	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00008	SYN8	SYNT00008.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	47894	A	AGG	251	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	48645	G	C	252	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	48645G>C	321P>321R	bcftools csq (local, not haplotype-aware)	Missense
+synth1	48743	G	GTCCA	253	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	48743G>GTCCA	288VYFVMPIETLNLRGWTEVPTNTPGLQWWCTIRLPLLFLYLVQQKLLLPDSIVIRNMPINLLVIMFIYRMVITTLLGRRAVVMIPLLSLSVPVFNNY*>288VGLFCHAYRDVKFTRMDGSAYQHTRTSMVVYNKVAIVIPILSSTEIIVT*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	48838	A	C	254	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	48838A>C	257C>257G	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49035	G	C	255	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00009	SYN9	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	49124	T	C	256	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49124T>C	230M>230V	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49201	A	G	257	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49201A>G	204I>204T	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49243	G	A	258	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49243G>A	190P>190L	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49292	T	C	259	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49292T>C	174T>174A	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49333	A	G	260	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49333A>G	160F>160S	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49385	G	A	261	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49385G>A	143L>143F	bcftools csq (local, not haplotype-aware)	Missense
+synth1	49523	G	T	262	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	49523G>T	97R>97S	bcftools csq (local, not haplotype-aware)	Missense
+synth1	50096	CCT	TCT	263	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00009	SYN9	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	50214	C	G	264	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	50214C>G	73C>73S	bcftools csq (local, not haplotype-aware)	Missense
+synth1	50323	C	G	265	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	50323C>G	37A>37P	bcftools csq (local, not haplotype-aware)	Missense
+synth1	50461	T	C	266	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00009	SYN9	SYNT00009.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	54595	G	A	280	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth1	54665	G	A	281	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	54665G>A	6C>6Y	bcftools csq (local, not haplotype-aware)	Missense
+synth1	54731	T	A	282	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	54731T>A	28I>28N	bcftools csq (local, not haplotype-aware)	Missense
+synth1	54787	A	G	283	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	54787A>G	47M>47V	bcftools csq (local, not haplotype-aware)	Missense
+synth1	55310	C	T	284	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	55362	C	G	285	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	55492	AA	A	286	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	55659	T	A	287	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	55659T>A	113L>113H	bcftools csq (local, not haplotype-aware)	Missense
+synth1	56018	G	A	288	1	stop_gained	HIGH	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	56018G>A	158W>158*	bcftools csq (local, not haplotype-aware)	Stop gained
+synth1	56091	TT	CT,T	289	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	56091TT>CT	183L	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	56091	TT	CT,T	289	2	frameshift_variant	HIGH	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	56091TT>T	182LLVKTGESSVPRLYRNNPLRISISLLVFRADSLNEPAGTSKSNKGHFKARVMSILLVFKMYSSMRMNRS*>182F*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth1	56138	T	C	290	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	56138T>C	198N	bcftools csq (local, not haplotype-aware)	Synonymous
+synth1	56463	GA	AA,G	291	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	56463	GA	AA,G	291	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	56561	A	T	292	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth1	56608	G	C	293	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	56608G>C	216E>216Q	bcftools csq (local, not haplotype-aware)	Missense
+synth1	56765	C	T,G	294	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	56765	C	T,G	294	2	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	56847	A	G	295	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth1	56880	C	CG	296	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00010	SYN10	SYNT00010.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	1224	A	T	310	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	1271	G	A	311	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	1501	T	C	312	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	1501T>C	61S>61P	bcftools csq (local, not haplotype-aware)	Missense
+synth2	1646	T	C	313	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	1692	AC	A	314	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	1747	A	G	315	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	1799	T	A	316	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	2158	A	G	317	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2158A>G	105H>105R	bcftools csq (local, not haplotype-aware)	Missense
+synth2	2197	CT	TC	318	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2197CT>TC	118S>118F	bcftools csq (local, not haplotype-aware)	Missense
+synth2	2325	A	G	319	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2325A>G	161I>161V	bcftools csq (local, not haplotype-aware)	Missense
+synth2	2467	C	A	320	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	2844	A	G	321	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2844A>G	221R>221G	bcftools csq (local, not haplotype-aware)	Missense
+synth2	2884	T	C	322	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2884T>C	234L>234P	bcftools csq (local, not haplotype-aware)	Missense
+synth2	2979	G	A	323	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	2979G>A	266A>266T	bcftools csq (local, not haplotype-aware)	Missense
+synth2	3050	G	A	324	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	3050G>A	289K	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	3369	A	AGTATTGA	325	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	3369	A	AGTATTGA	325	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00012	SYN12-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth2	3414	A	C	326	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	3414	A	C	326	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00012	SYN12-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth2	3689	A	G	327	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	3689	A	G	327	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00012	SYN12-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth2	3862	CCC	TTATA	328	1	feature_elongation	HIGH	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Other
+synth2	3862	CCC	TTATA	328	1	frameshift_variant&feature_elongation	HIGH	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	3862CCC>TTATA	332PTLNISSHERATSGLPILRPVRLLLSLPPTIKRSECTSAEPQA*>332L*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	4207	CTC	TCATA	329	1	feature_elongation	HIGH	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Other
+synth2	4207	CTC	TCATA	329	1	frameshift_variant&feature_elongation	HIGH	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	4207CTC>TCATA	359PPTIKRSECTSAEPQA*>359LIRLLRDQNARALNPKL	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	4420	T	C	330	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00011	SYN11	SYNT00011.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	5069	T	C	331	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00012	SYN12-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth2	5151	A	G	332	1	non_coding_transcript_variant	MODIFIER	Ensembl term ranking	SYNG00012	SYN12-AS	NA	lncRNA	NA	NA	bcftools csq (local, not haplotype-aware)	Non-coding transcript
+synth2	7921	G	A	338	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	7972	CA	C	339	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	8086	A	G	340	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	8086A>G	223H	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	8210	ACTAGAGTG	A	341	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	8210ACTAGAGTG>A	179YTLVLLKLVLAAEGQEQSSKERLSFRQSGIHNNIVYVHNAVASDHSKSYRFTVTFKL*>179YSLKIGPRC*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	8566	T	C	342	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	8654	A	T	343	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	8890	T	C,A	344	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	8890	T	C,A	344	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	8961	T	G	345	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synth2	8961	T	G	345	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	8961T>G	145I	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	9237	T	C	346	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	9491	AT	A	347	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synth2	9491	AT	A	347	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	9491AT>A	106IFNFRLRLYVCAHAITPKCFWRKALQSNRRTNNSFKGLDIVDRKVSRIVCGVCENLYYADGFDGQSRLVEAHKYTLVLLKLVLAAEGQEQSSKERLSFRQSGIHNNIVYVHNAVASDHSKSYRFTVTFKL*>106YSTFGYVYMFAHML*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	9573	C	G	348	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	9573C>G	79G>79R	bcftools csq (local, not haplotype-aware)	Missense
+synth2	9619	A	G	349	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	9619A>G	63Y	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	9658	CAA	C	350	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	9658CAA>C	50LSMSTSRTNIWIPYQLLMPITAKYFVTGKGSIAFESGAQANVADGRVCLSKITGLDIFNFRLRLYVCAHAITPKCFWRKALQSNRRTNNSFKGLDIVDRKVSRIVCGVCENLYYADGFDGQSRLVEAHKYTLVLLKLVLAAEGQEQSSKERLSFRQSGIHNNIVYVHNAVASDHSKSYRFTVTFKL*>50VDVDI*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	9726	G	A	351	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	9726G>A	28R>28C	bcftools csq (local, not haplotype-aware)	Missense
+synth2	9912	G	A	352	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00013	SYN13	SYNT00013.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	14624	A	G	373	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	14658	C	T	374	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	14658C>T	2C	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	14775	A	G	375	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	14775A>G	41V	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	14824	A	G	376	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	14824A>G	58I>58V	bcftools csq (local, not haplotype-aware)	Missense
+synth2	15178	G	GATC	377	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	15483	AAACG	A	378	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	15483AAACG>A	64LNGSRSTKFVTLHLRRRNLIMVGMKAESKFLLNTCLWQRWGHSPRNLNLGRGLSQIRPSSIYFDIGCLRLRNHRELDLSNSHDLQNDSFLTRLFSFLYDRTATNIRLRTYYVFNFYIASKNQDGIYTGNNSAVFICWKASLASLLALVFHKRFSSCIHLRKKSLEETSSIVFGLRTIMSKRILSSRFVLSKLFQLDIHAAWLELELINNNDCKREFLSYDIGLPLNVLYYGVRDVSIFRDAVMQRSVLSQVLKHQGCSHPEYCPAAKHGQCPSLALAKRRDKDNHHQRDRWRKALIIKQEIIENSPTLLNH*>64LDLVQPNLLRCICAVGI*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	15735	T	A	379	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	16251	C	G	380	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	16251C>G	109N>109K	bcftools csq (local, not haplotype-aware)	Missense
+synth2	16372	CAT	TGGCA	381	1	feature_elongation	HIGH	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Other
+synth2	16372	CAT	TGGCA	381	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	16573	T	A	382	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	16573T>A	157F>157L	bcftools csq (local, not haplotype-aware)	Missense
+synth2	16821	T	C	383	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	16821T>C	240I>240T	bcftools csq (local, not haplotype-aware)	Missense
+synth2	16919	A	G	384	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	16919A>G	273N>273D	bcftools csq (local, not haplotype-aware)	Missense
+synth2	17016	T	C	385	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	17016T>C	305V>305A	bcftools csq (local, not haplotype-aware)	Missense
+synth2	17073	A	G	386	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	17073A>G	324E>324G	bcftools csq (local, not haplotype-aware)	Missense
+synth2	17116	CCT	TCT	387	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	17116CCT>TCT	338A	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	17153	C	T	388	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	17153C>T	351R>351C	bcftools csq (local, not haplotype-aware)	Missense
+synth2	17191	G	A	389	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	17191G>A	363E	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	17234	C	T	390	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	17358	A	G	391	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00014	SYN14	SYNT00014.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	21248	CA	TA,C	404	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	21248	CA	TA,C	404	2	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	21320	G	A	405	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	21479	T	C	406	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	21479T>C	210Y>210C	bcftools csq (local, not haplotype-aware)	Missense
+synth2	21695	T	A	407	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	21935	CT	TT,C	408	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	21935	CT	TT,C	408	2	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	22055	T	C	409	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22055T>C	179T>179A	bcftools csq (local, not haplotype-aware)	Missense
+synth2	22107	A	G	410	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22107A>G	161L	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	22235	A	G	411	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	22416	G	T	412	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22416G>T	155Q>155K	bcftools csq (local, not haplotype-aware)	Missense
+synth2	22458	A	C	413	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22458A>C	141W>141G	bcftools csq (local, not haplotype-aware)	Missense
+synth2	22508	C	T	414	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22508C>T	124G>124D	bcftools csq (local, not haplotype-aware)	Missense
+synth2	22767	G	T	415	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	22885	A	G	416	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	22885A>G	89L>89S	bcftools csq (local, not haplotype-aware)	Missense
+synth2	23003	C	T	417	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	23433	C	T	418	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	23433C>T	69R>69K	bcftools csq (local, not haplotype-aware)	Missense
+synth2	23500	C	T	419	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	23500C>T	47V>47I	bcftools csq (local, not haplotype-aware)	Missense
+synth2	23561	T	C	420	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	23561T>C	26I>26M	bcftools csq (local, not haplotype-aware)	Missense
+synth2	23753	G	T	421	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00015	SYN15	SYNT00015.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	27998	A	G	437	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	27998A>G	5Y>5C	bcftools csq (local, not haplotype-aware)	Missense
+synth2	28076	G	T	438	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	28076G>T	31G>31V	bcftools csq (local, not haplotype-aware)	Missense
+synth2	28198	T	C	439	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	28308	A	ATG	440	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	28400	C	T	441	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	28530	C	T	442	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synth2	28530	C	T	442	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	28530C>T	34A>34V	bcftools csq (local, not haplotype-aware)	Missense
+synth2	28574	T	A	443	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	28574T>A	49W>49R	bcftools csq (local, not haplotype-aware)	Missense
+synth2	28897	A	G	444	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	29379	A	G	445	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	29732	T	C	446	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	29961	A	G	447	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	29961A>G	136I>136M	bcftools csq (local, not haplotype-aware)	Missense
+synth2	29999	A	G	448	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	29999A>G	149E>149G	bcftools csq (local, not haplotype-aware)	Missense
+synth2	30284	C	T	449	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	30431	C	A	450	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	30620	C	T	451	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	30840	T	C	452	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	30840T>C	197F>197S	bcftools csq (local, not haplotype-aware)	Missense
+synth2	30911	C	T,A	453	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	30911C>T	221H>221Y	bcftools csq (local, not haplotype-aware)	Missense
+synth2	30911	C	T,A	453	2	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	30911C>A	221H>221N	bcftools csq (local, not haplotype-aware)	Missense
+synth2	31066	GCAGGT	G	454	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	31066GCAGGT>G	272RQVSARGKVIKLVRSSMCPYAGQRVAVLVKEDKVYNILATFLLCQKSDNWMMISIVIKVLKWVHAATELCAKPTPLSTDLRLCKANLSCFRNLYIRHVKVKHSPPTFHRLQLTTKWLCISVEDSKSIDRAAEFERTVSD*>272RLGTRKSYKVGKVEYVSVCWTESCSFGKGR*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	31124	GCT	G	455	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	31124GCT>G	292AGQRVAVLVKEDKVYNILATFLLCQKSDNWMMISIVIKVLKWVHAATELCAKPTPLSTDLRLCKANLSCFRNLYIRHVKVKHSPPTFHRLQLTTKWLCISVEDSKSIDRAAEFERTVSD*>292GTESCSFGKGR*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	31334	C	A	456	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	31334C>A	362R	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	31430	GA	AG	457	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	31430GA>AG	394D>394S	bcftools csq (local, not haplotype-aware)	Missense
+synth2	31512	T	C	458	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	31543	TCG	T	459	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	31636	C	T	460	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00016	SYN16	SYNT00016.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	34568	A	ACGCTTC	471	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synth2	34741	A	G	472	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	34741A>G	319V	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	34909	A	G,T	473	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	34909A>G	263F	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	34909	A	G,T	473	2	missense_variant	MODERATE	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	34909A>T	263F>263L	bcftools csq (local, not haplotype-aware)	Missense
+synth2	35189	T	G	474	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	35229	C	G	475	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	35629	T	G	476	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	35629T>G	209P	bcftools csq (local, not haplotype-aware)	Synonymous
+synth2	35781	G	A	477	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	35899	GT	G	478	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	36340	AC	A	479	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	36340AC>A	187SKYIRAAQHNSKGRIGVSTDLKPRLGHLKRRFSLESLVAGLYGKDVQTCNSIMLSQIDTLTVYQLLKDSMLLVKCLFADADVLLPRLSARPRGKRVCSYLHIRPNSALRGKRALNLDLDIHRTWKKLYKVGCVTTSTSCHYC*>187INTYGPRSTIQRAELVSQLT*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	36392	G	GT	480	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	36392G>GT	170TGFMCWLSPTCGSGDGESKYIRAAQHNSKGRIGVSTDLKPRLGHLKRRFSLESLVAGLYGKDVQTCNSIMLSQIDTLTVYQLLKDSMLLVKCLFADADVLLPRLSARPRGKRVCSYLHIRPNSALRGKRALNLDLDIHRTWKKLYKVGCVTTSTSCHYC*>170NWLHVLAISYLWIRRRGE*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	36461	A	G	481	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	36775	A	G	482	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	37105	A	G	483	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	37105A>G	134V>134A	bcftools csq (local, not haplotype-aware)	Missense
+synth2	37165	A	G	484	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	37165A>G	114I>114T	bcftools csq (local, not haplotype-aware)	Missense
+synth2	37220	GCT	ACT	485	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	37287	A	C	486	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synth2	37359	G	A	487	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	37359G>A	101P>101L	bcftools csq (local, not haplotype-aware)	Missense
+synth2	37407	AGC	A	488	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	37407AGC>A	84VLFERIITILHPLLYVQPYLWHVTRRLRNCIEDWHTICGIIFVGFLDQHLVFTRVEKSNWSRSLPTKMICLPQILDEPPNLFSICVTGFMCWLSPTCGSGDGESKYIRAAQHNSKGRIGVSTDLKPRLGHLKRRFSLESLVAGLYGKDVQTCNSIMLSQIDTLTVYQLLKDSMLLVKCLFADADVLLPRLSARPRGKRVCSYLHIRPNSALRGKRALNLDLDIHRTWKKLYKVGCVTTSTSCHYC*>84VLRANYNNTPSTAICSTIPLACDSPVTELH*	bcftools csq (local, not haplotype-aware)	Frameshift
+synth2	37475	C	A	489	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	37475C>A	62M>62I	bcftools csq (local, not haplotype-aware)	Missense
+synth2	37690	G	A	490	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synth2	37759	A	ACTA	491	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00017	SYN17	SYNT00017.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synthX	1222	A	G	504	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synthX	1262	G	A	505	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR
+synthX	1401	TTC	T	506	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	1401TTC>T	27TSLKKIEPPDLKAARPCGLLLAEPKKSPKIKCRILFCIDNLTSFSKIDYELLITNSRFSRSGHILYVNKYVCDDFHAIDHTKPVTRIIEHILDRRNVPTNERNKFLARLKREIAGRIRNAPPRPGSQNLLQNHRSRMLRSRNCANIDVQNEFQVWLISSLTSRESMRRPTISRFPDEDKPTFHTERVILIQNLARLNYYCDGLKTQDSHVYDQITLNELLLERPEMSFKVYAGFNRRGTFKSTWNDSTLRGDRPPTVWSELTNTPPPSLCGCTHSDSTRLLLLLTGSVSLALWITGRNCVKGEMIFPSGTRDLVICYNQPGVCQITLAR*>27TFKEDRTP*	bcftools csq (local, not haplotype-aware)	Frameshift
+synthX	1435	G	A	507	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	1435G>A	39A>39T	bcftools csq (local, not haplotype-aware)	Missense
+synthX	2298	ACT	GCT	508	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	2298ACT>GCT	107T>107A	bcftools csq (local, not haplotype-aware)	Missense
+synthX	2336	T	A	509	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	2336T>A	119D>119E	bcftools csq (local, not haplotype-aware)	Missense
+synthX	2558	A	T	510	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	2558A>T	193R	bcftools csq (local, not haplotype-aware)	Synonymous
+synthX	2613	C	G	511	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	2613C>G	212R>212G	bcftools csq (local, not haplotype-aware)	Missense
+synthX	2655	T	A	512	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	2655T>A	226C>226S	bcftools csq (local, not haplotype-aware)	Missense
+synthX	2930	T	C	513	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synthX	3403	C	T	514	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	3403C>T	247L	bcftools csq (local, not haplotype-aware)	Synonymous
+synthX	3451	C	G	515	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	3451C>G	263R>263G	bcftools csq (local, not haplotype-aware)	Missense
+synthX	3489	TA	T	516	1	frameshift_variant	HIGH	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	3489TA>T	275LRGDRPPTVWSELTNTPPPSLCGCTHSDSTRLLLLLTGSVSLALWITGRNCVKGEMIFPSGTRDLVICYNQPGVCQITLAR*>275LGGIVPPQSGAN*	bcftools csq (local, not haplotype-aware)	Frameshift
+synthX	3539	C	A	517	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	3539C>A	292P>292H	bcftools csq (local, not haplotype-aware)	Missense
+synthX	3764	A	C	518	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synthX	4125	T	C	519	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synthX	4250	A	G	520	1	synonymous_variant	LOW	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	4250A>G	337R	bcftools csq (local, not haplotype-aware)	Synonymous
+synthX	4315	C	T	521	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synthX	4411	T	C	522	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synthX	4474	T	A	523	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00018	SYN18	SYNT00018.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synthX	11296	A	C	537	1	3_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	3' UTR
+synthX	11590	G	A	538	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	11590G>A	274H>274Y	bcftools csq (local, not haplotype-aware)	Missense
+synthX	11947	A	G	539	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	11947A>G	155C>155R	bcftools csq (local, not haplotype-aware)	Missense
+synthX	11979	A	C	540	1	splice_region_variant	LOW	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Splice region
+synthX	11979	A	C	540	1	missense_variant	MODERATE	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	11979A>C	144L>144R	bcftools csq (local, not haplotype-aware)	Missense
+synthX	12877	T	C	542	1	intron_variant	MODIFIER	Ensembl term ranking	SYNG00019	SYN19	NA	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	Intronic
+synthX	13216	A	G	543	1	5_prime_UTR_variant	MODIFIER	Ensembl term ranking	SYNG00019	SYN19	SYNT00019.1	protein_coding	NA	NA	bcftools csq (local, not haplotype-aware)	5' UTR

@@ -1,0 +1,67 @@
+# VariantScope default configuration.
+# Every filter is disabled (null) by default: an unconfigured run describes the
+# input as it is. Copy this file, edit it, and pass it with --config.
+
+threads: 1                      # htslib/bcftools/VEP threads; the Python analysis is single-threaded
+
+classification:
+  trim_alleles: true            # trim shared suffix, then shared prefix, before classifying
+  mnp_policy: mnp               # mnp | complex: label for equal-length substitutions > 1 bp
+  sv_length_threshold: 50       # sequence-resolved indels at least this long are flagged as SV-sized
+
+filtering:
+  # Site-level filters
+  min_qual: null                # keep QUAL >= value
+  missing_qual: keep            # keep | fail: treatment of QUAL '.' when min_qual is set
+  require_pass: false           # require FILTER = PASS
+  unfiltered_is_pass: true      # with require_pass, does FILTER '.' (no filter applied) pass?
+  exclude_filters: []           # reject records carrying any of these FILTER values
+  max_missing: null             # maximum fraction of samples not fully called
+  min_maf: null                 # minimum minor allele frequency
+  multiallelic_maf: nonmajor    # nonmajor (use 1 - max allele frequency) | skip
+  min_af: null                  # keep if any ALT allele has AF >= value
+  max_af: null                  # keep if any ALT allele has AF <= value
+  include_types: []             # e.g. [SNP, insertion, deletion]
+  exclude_types: []             # e.g. [symbolic_SV, breakend]
+  # Genotype-level filters: failing calls become missing, before site filters run
+  min_gq: null
+  min_depth: null               # FORMAT/DP
+  min_allele_balance: null      # heterozygous calls only, from FORMAT/AD
+  max_allele_balance: null
+  missing_format_value: keep    # keep | mask: calls whose GQ/DP/AD value is absent
+  # Sample-level filter, evaluated after genotype masking
+  max_sample_missing: null
+
+normalization:
+  backend: python               # python | bcftools
+  left_align: true
+  decompose: true               # split multiallelic records
+  other_allele: "0"             # code for the other ALT alleles after splitting: "0" (AN kept) | "."
+  on_ref_mismatch: abort        # abort | skip (leave the record unchanged and log it)
+  assembly: null                # label recorded in every output, e.g. GRCh38
+
+annotation:
+  upstream_window: 5000
+  downstream_window: 5000
+  flanking_counts_as_gene: false  # count upstream/downstream variants in gene summaries
+  snpeff_executable: snpEff
+  snpeff_database: null
+  vep_executable: vep
+  vep_args: ["--cache", "--offline"]
+  timeout_seconds: 3600
+
+population:
+  sample_column: sample
+  population_column: population
+  min_samples_per_population: 5
+  min_fst_sites: 20
+  hwe_min_samples: 10
+  non_autosomal_contigs: [X, Y, MT, M, chrX, chrY, chrM, chrMT]
+  max_pairwise_samples: 200
+
+report:
+  title: Genomic variant analysis
+  figure_dpi: 300
+  max_json_variants: 10000      # variants.tsv always holds every record
+  max_table_rows: 25
+  max_heatmap_sites: 200

@@ -1,0 +1,3 @@
+population	n_samples	n_hom_ref	n_het	n_hom_alt	n_haploid_ref	n_haploid_alt	n_partial_missing	n_missing	missing_rate	segregating_sites	private_alt_alleles	n_heterozygosity_sites	mean_observed_heterozygosity	mean_expected_heterozygosity	inbreeding_coefficient
+POP_A	12	3647	1715	841	357	169	12	219	0.0331897	482	72	502	0.276566	0.275842	-0.00262621
+POP_B	12	3538	1808	926	374	161	15	138	0.0219828	509	98	502	0.289768	0.289853	0.000291161

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use VariantScope, please cite it using this metadata."
+type: software
+title: "VariantScope: Genomic Variant Analysis and Annotation Toolkit"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - given-names: Alperen
+    family-names: Göçmen
+keywords:
+  - bioinformatics
+  - genomics
+  - VCF
+  - variant analysis
+  - allele frequency
+# Add "repository-code" and "doi" once the repository and an archived release exist.

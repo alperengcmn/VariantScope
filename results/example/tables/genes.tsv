@@ -1,0 +1,20 @@
+gene_id	gene_name	n_transcripts_hit	n_sites	n_alleles	n_multiallelic_sites	n_shared_with_other_genes	site_types	consequences	most_severe_term	n_high	n_moderate	n_low	n_modifier	n_unknown	mean_af	max_af	mean_qual	mean_depth	mean_missing_rate
+SYNG00005	SYN5	1	28	29	1	0	SNP: 20; insertion: 6; deletion: 2	Intronic: 12; Frameshift: 4; Missense: 4; 3' UTR: 3; Synonymous: 2; In-frame deletion: 1; In-frame insertion: 1; Splice region: 1; Start lost: 1	frameshift_variant	5	6	3	15	0	0.262177	0.9375	623.479	32.2043	0.0282738
+SYNG00016	SYN16	1	24	25	1	0	SNP: 19; deletion: 3; MNP: 1; insertion: 1	Missense: 10; Intronic: 9; 3' UTR: 3; Frameshift: 2; Synonymous: 1	frameshift_variant	2	10	1	12	0	0.317505	0.73913	633.821	32.1896	0.0329861
+SYNG00011	SYN11	1	21	21	0	3	SNP: 16; complex: 2; MNP: 1; deletion: 1; insertion: 1	Intronic: 8; Missense: 7; 5' UTR: 2; Frameshift: 2; 3' UTR: 1; Synonymous: 1	frameshift_variant	2	7	1	11	0	0.364001	0.979167	758.695	31.7258	0.0218254
+SYNG00017	SYN17	1	21	22	1	0	SNP: 15; deletion: 3; insertion: 3	Intronic: 8; Missense: 5; Frameshift: 3; Synonymous: 3; 5' UTR: 2; 3' UTR: 1	frameshift_variant	3	5	3	11	0	0.278889	0.770833	639.524	32.3618	0.0178571
+SYNG00018	SYN18	1	20	20	0	0	SNP: 18; deletion: 2	Missense: 7; 3' UTR: 3; Intronic: 3; Synonymous: 3; 5' UTR: 2; Frameshift: 2	frameshift_variant	2	7	3	8	0	0.263905	0.764706	692.31	24.763	0.0333333
+SYNG00001	SYN1	1	19	22	3	0	SNP: 15; insertion: 3; mixed: 1	Intronic: 11; Missense: 5; 3' UTR: 2; 5' UTR: 2; In-frame insertion: 1; Synonymous: 1	inframe_insertion	0	6	1	15	0	0.279524	0.625	607.347	31.5047	0.0197368
+SYNG00007	SYN7	1	19	22	3	0	SNP: 16; deletion: 2; mixed: 1	Missense: 9; Intronic: 4; 5' UTR: 3; Synonymous: 2; 3' UTR: 1; Frameshift: 1; Start lost: 1; Stop gained: 1	stop_gained	3	9	2	8	0	0.234086	0.666667	808.579	32.0469	0.0241228
+SYNG00014	SYN14	1	19	19	0	0	SNP: 16; complex: 1; deletion: 1; insertion: 1	Missense: 8; Synonymous: 4; 3' UTR: 2; Intronic: 2; 5' UTR: 1; Frameshift: 1; Other: 1	frameshift_variant	2	8	4	5	0	0.249401	0.931818	748.147	31.9318	0.0241228
+SYNG00015	SYN15	1	18	20	2	0	SNP: 16; mixed: 2	Missense: 9; Intronic: 6; 3' UTR: 3; 5' UTR: 1; Synonymous: 1	missense_variant	0	9	1	10	0	0.288678	0.875	632.356	32.1497	0.0138889
+SYNG00004	SYN4	1	17	17	0	0	SNP: 13; deletion: 4	Missense: 6; Intronic: 5; 5' UTR: 2; Synonymous: 2; 3' UTR: 1; Frameshift: 1	frameshift_variant	1	6	2	8	0	0.267012	0.704545	689.529	31.7186	0.0269608
+SYNG00006	SYN6	1	17	18	1	0	SNP: 14; insertion: 2; mixed: 1	Missense: 6; Synonymous: 4; 3' UTR: 3; Intronic: 2; 5' UTR: 1; Frameshift: 1; Splice donor: 1	splice_donor_variant	2	6	4	6	0	0.321283	0.978261	662.276	31.755	0.0318627
+SYNG00010	SYN10	1	17	20	3	0	SNP: 13; mixed: 2; deletion: 1; insertion: 1	Intronic: 6; Missense: 5; 3' UTR: 4; Synonymous: 2; 5' UTR: 1; Frameshift: 1; Stop gained: 1	stop_gained	2	5	2	11	0	0.23367	0.978261	616.4	32.3798	0.0171569
+SYNG00002	SYN2	1	16	17	1	2	SNP: 14; MNP: 1; deletion: 1	Missense: 5; 3' UTR: 3; Intronic: 3; Synonymous: 3; 5' UTR: 1; Frameshift: 1; Splice region: 1	frameshift_variant	1	5	4	7	0	0.310156	0.875	711.65	31.9093	0.0182292
+SYNG00009	SYN9	1	16	16	0	0	SNP: 14; insertion: 2	Missense: 11; Intronic: 2; 3' UTR: 1; 5' UTR: 1; Frameshift: 1	frameshift_variant	1	11	0	4	0	0.258773	0.854167	614.087	31.7278	0.0208333
+SYNG00013	SYN13	1	15	16	1	0	SNP: 11; deletion: 4	Intronic: 5; Frameshift: 3; 3' UTR: 2; Missense: 2; Synonymous: 2; 5' UTR: 1; Splice region: 1	frameshift_variant	3	2	3	8	0	0.243169	0.822222	753.493	32.1079	0.0388889
+SYNG00008	SYN8	1	13	14	1	0	SNP: 13	Missense: 6; Intronic: 3; 3' UTR: 2; 5' UTR: 1; Stop gained: 1; Synonymous: 1	stop_gained	1	6	1	6	0	0.263889	0.880952	658.254	31.791	0.0641026
+SYNG00003	SYN3-AS	1	6	6	0	2	SNP: 4; complex: 1; insertion: 1	Non-coding transcript: 5; Other: 1	feature_elongation	1	0	0	5	0	0.309028	0.5	738.5	31.891	0.00694444
+SYNG00019	SYN19	1	6	6	0	0	SNP: 6	Missense: 3; 3' UTR: 1; 5' UTR: 1; Intronic: 1	missense_variant	0	3	0	3	0	0.401494	0.941176	723.617	24.0697	0.0277778
+SYNG00012	SYN12-AS	0	5	5	0	3	SNP: 4; insertion: 1	Non-coding transcript: 5	non_coding_transcript_variant	0	0	0	5	0	0.379694	0.979167	743.06	32.9274	0.025
